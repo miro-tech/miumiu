@@ -1,83 +1,481 @@
-vless://d5c55b67-3495-40f2-986e-7cf756e6addf@s4.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2Fapi%2Flogs%2Fkey%3D65se4fs85e556s5e5rf6se8r23se16e8fs5se4fsEFSEefffef&security=tls&sni=s4.ir-learn.com&type=ws#Other-Germany zula 1729
-vless://cf140a83-9a10-4ab8-bfd4-9742b9a449e4@34.245.156.66:44181?alpn=h2%2Chttp%2F1.1&encryption=none&extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&fp=chrome&host=&mode=auto&path=%2Fcpanel%2Floga%2Fapi%2Fkey%3D88885sef65se6fsef&security=tls&sni=&type=xhttp&x_padding_bytes=100-1000#Other-Ireland 3277
-vless://cf140a83-9a10-4ab8-bfd4-9742b9a449e4@aws5.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D65sef1es23f4ef1s6ef4se3f1se5f4s569663639526&security=tls&sni=aws5.ir-learn.com&type=ws#Other-United Kingdom 2487
-vless://cf140a83-9a10-4ab8-bfd4-9742b9a449e4@[2a05:d018:15c3:8100:c390:88ec:eef9:b1cf]:14497?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-Ireland VIP 7737
-vless://d0b92962-b469-47df-845d-2488b7eea9b7@91.107.246.81:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-Germany-VIP 9818
-vless://40992c2a-513e-4837-9594-23411fd42afd@134.199.155.244:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Australia 2021
-vless://40992c2a-513e-4837-9594-23411fd42afd@165.22.191.67:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 6149
-vless://83462587-b25b-4e4d-87a7-ee1448988a1e@23.21.78.224:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Drltll99a13k00m7bheqvv96kw69ce6jxp3vtjtsmb5aai8hjvle4bqz5h5jqm9t3&security=tls&sni=aws98-e05a.ir-learn.com&type=ws#Other-United States 9266
-vless://40992c2a-513e-4837-9594-23411fd42afd@172.234.205.64:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 8888
-vless://40992c2a-513e-4837-9594-23411fd42afd@34.253.118.64:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Ireland 5168
-vless://40992c2a-513e-4837-9594-23411fd42afd@139.59.180.155:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United Kingdom 5714
-vless://40992c2a-513e-4837-9594-23411fd42afd@178.128.241.226:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Netherlands 7944
-vless://40992c2a-513e-4837-9594-23411fd42afd@23.20.80.180:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-United States 2453
-vless://40992c2a-513e-4837-9594-23411fd42afd@157.230.22.162:443?flow=x26-3-27&encryption=none&fp=chrome&headerType=http&path=%2F&pbk=gPBfmSA6lnQVw-GtlxHF1UdWCfgzD0X2PFWXN2cx12U&security=reality&sid=1536&sni=www.cloudflare.com&spx=%2F9ea5cee1325a33b&support-x25519mlkem768=true&type=tcp#normalx-Germany 4854
-vless://a5842ead-4a3a-48fb-8bf8-40b8cabcb948@3.69.57.134:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dzemhofvjubbzw8zsu0wop3u9df4r1mx7vl4j9cnirq7tw5p5rxu3jr9fofo0dykg&security=tls&sni=aws100-e525.ir-learn.com&type=ws#Other-Germany 4280
-vless://40992c2a-513e-4837-9594-23411fd42afd@104.248.160.118:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United Kingdom 5015
-vless://40992c2a-513e-4837-9594-23411fd42afd@3.15.140.15:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-United States 5406
-vless://40992c2a-513e-4837-9594-23411fd42afd@159.223.125.17:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 2195
-vless://40992c2a-513e-4837-9594-23411fd42afd@52.16.68.90:443?flow=x26-3-27&encryption=none&fp=chrome&headerType=http&path=%2F&pbk=gPBfmSA6lnQVw-GtlxHF1UdWCfgzD0X2PFWXN2cx12U&security=reality&sid=1536&sni=www.cloudflare.com&spx=%2F9ea5cee1325a33b&support-x25519mlkem768=true&type=tcp#Other-Ireland 9942
-vless://40992c2a-513e-4837-9594-23411fd42afd@18.171.117.200:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-United Kingdom 2693
-vless://40992c2a-513e-4837-9594-23411fd42afd@3.126.73.149:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-Germany 4335
-vless://d49a8af1-4934-4a68-bb62-bcf3938a7e52@184.33.66.235:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3De1gfjs2owczfr9027acwt7byu89tu7zyu497q8bduck2fnk9y5xh8siwmbvfxwf4&security=tls&sni=aws63-1123.ir-learn.com&type=ws#Other-United States 9195
-vless://40992c2a-513e-4837-9594-23411fd42afd@3.16.81.234:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-United States 4132
-vless://40992c2a-513e-4837-9594-23411fd42afd@161.35.16.190:443?flow=x26-3-27&encryption=none&fp=chrome&headerType=http&path=%2F&pbk=gPBfmSA6lnQVw-GtlxHF1UdWCfgzD0X2PFWXN2cx12U&security=reality&sid=1536&sni=www.cloudflare.com&spx=%2F9ea5cee1325a33b&support-x25519mlkem768=true&type=tcp#normalx-Germany 5686
-vless://40992c2a-513e-4837-9594-23411fd42afd@167.71.73.210:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Netherlands 480
-vless://40992c2a-513e-4837-9594-23411fd42afd@51.44.118.93:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-France 5995
-vless://fd609c20-40c8-4ac8-a294-28f8a40bc6ad@aws16-beee.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dj5y3isv065cz6h8lyfhtqk5dsfianl9dilnlatetn8bx1mre0tahl7gc6z3zszve&security=tls&sni=aws16-beee.ir-learn.com&type=ws#Other-United States 9230
-vless://40992c2a-513e-4837-9594-23411fd42afd@161.35.109.237:443?flow=x26-3-27&encryption=none&fp=chrome&headerType=http&path=%2F&pbk=gPBfmSA6lnQVw-GtlxHF1UdWCfgzD0X2PFWXN2cx12U&security=reality&sid=1536&sni=www.cloudflare.com&spx=%2F9ea5cee1325a33b&support-x25519mlkem768=true&type=tcp#normalx-United States 5098
-vless://40992c2a-513e-4837-9594-23411fd42afd@172.239.147.241:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 4513
-vless://40992c2a-513e-4837-9594-23411fd42afd@50.116.1.140:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 1126
-vless://40992c2a-513e-4837-9594-23411fd42afd@18.237.2.238:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-United States 1700
-vless://40992c2a-513e-4837-9594-23411fd42afd@172.232.214.118:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Italy 7076
-vless://40992c2a-513e-4837-9594-23411fd42afd@23.20.80.180:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-United States 1625
-vless://224834a2-7496-40d1-aa57-262675b2b25f@16.16.41.238:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D23yfyd6vggwu9vaf5o68gpyovsw0iecloh287pzq0qj5yqkwtnxkfwz4egj9thd9&security=tls&sni=aws65-f5b3.ir-learn.com&type=ws#Other-Sweden 8722
-vless://40992c2a-513e-4837-9594-23411fd42afd@159.203.184.139:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 9491
-vless://40992c2a-513e-4837-9594-23411fd42afd@206.189.106.248:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Netherlands 2117
-vless://40992c2a-513e-4837-9594-23411fd42afd@172.234.116.142:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Sweden 7923
-vless://40992c2a-513e-4837-9594-23411fd42afd@54.71.100.125:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-United States 5379
-vless://40992c2a-513e-4837-9594-23411fd42afd@18.194.187.76:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-Germany 9419
-vless://40992c2a-513e-4837-9594-23411fd42afd@100.49.176.109:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-United States 6898
-vless://cce7ed72-0d9a-47db-82ea-f25ee5ebbf58@aws7.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=&path=%2FCpanel%2Fapi%2Flogs%2Fkey999s6ef6sef545ef3sef32se3fse2ffef63646565656565&security=tls&sni=aws7.ir-learn.com&type=ws#Other-Germany VIP ZONE 4101
-vless://cf140a83-9a10-4ab8-bfd4-9742b9a449e4@aws1.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D65sef1es23f4ef1s6ef4se3f1se5f4s569663639526&security=tls&sni=aws1.ir-learn.com&type=ws#Other-Germany vip zone 2565
-vless://40992c2a-513e-4837-9594-23411fd42afd@172.234.246.125:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 5390
-vless://40992c2a-513e-4837-9594-23411fd42afd@170.64.171.94:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Australia 7717
-vless://40992c2a-513e-4837-9594-23411fd42afd@3.16.81.234:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-United States 5105
-vless://cce7ed72-0d9a-47db-82ea-f25ee5ebbf58@aws6.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=&path=%2FCpanel%2Fapi%2Flogs%2Fkey999s6ef6sef545ef3sef32se3fse2ffef63646565656565&security=tls&sni=aws6.ir-learn.com&type=ws#Other-Sweden VIP ZONE 8256
-vless://40992c2a-513e-4837-9594-23411fd42afd@172.232.193.43:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Italy 2648
-vless://40992c2a-513e-4837-9594-23411fd42afd@3.76.123.195:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-Germany 5792
-vless://40992c2a-513e-4837-9594-23411fd42afd@137.184.57.24:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 9472
-vless://40992c2a-513e-4837-9594-23411fd42afd@56.228.160.149:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-Sweden 5049
-vless://40992c2a-513e-4837-9594-23411fd42afd@172.238.229.35:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Italy 8409
-vless://40992c2a-513e-4837-9594-23411fd42afd@139.59.189.188:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United Kingdom 951
-vless://f2024a2f-ad06-4c46-bf21-3b0e67e8553a@54.69.122.218:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dtiraoyionnfi23cdexnf3e7iapmr2r0k3rttrrcwbn76u5r8u46kh4neu1hk9nzj&security=tls&sni=aws90-d382.ir-learn.com&type=ws#Other-United States 8649
-vless://40992c2a-513e-4837-9594-23411fd42afd@159.65.59.243:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United Kingdom 485
-vless://40992c2a-513e-4837-9594-23411fd42afd@74.207.252.239:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 847
-vless://40992c2a-513e-4837-9594-23411fd42afd@45.79.198.123:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 6420
-vless://43080f14-bc62-4c51-bb90-7e6ed77efaf2@3.88.139.140:24715?type=tcp&encryption=none&security=none#Other-United Stated VIP 5868
-vless://40992c2a-513e-4837-9594-23411fd42afd@15.134.57.136:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-Australia 1287
-vless://63c3eab5-4333-463c-aaff-e2b1dfbadad5@13.61.204.146:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Du8zmbhdn7zk43f552yzlxctyfd50wgzy5g0hp8amn01wxgymuu39vsvqvvpdot3n&security=tls&sni=aws92-a1f3.ir-learn.com&type=ws#Other-Sweden 9449
-vless://40992c2a-513e-4837-9594-23411fd42afd@44.251.145.107:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-United States 3355
-vless://40992c2a-513e-4837-9594-23411fd42afd@64.226.88.13:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Germany 5
-vless://40992c2a-513e-4837-9594-23411fd42afd@176.34.209.203:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Ireland 2305
-vless://40992c2a-513e-4837-9594-23411fd42afd@67.207.90.26:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 8686
-vless://40992c2a-513e-4837-9594-23411fd42afd@51.44.54.129:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-France 8717
-vless://40992c2a-513e-4837-9594-23411fd42afd@172.235.166.254:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Netherlands 9862
-vless://80e679e1-36ba-4f0d-a0b6-6f14674e18ef@aws13-e282.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dvrfwk2xglf1to2yeuv6ggwo0ggznutl7ispy8ryea339666zop3s3mqxf8x1feuh&security=tls&sni=aws13-e282.ir-learn.com&type=ws#Other-United Kingdom 5556
-vless://40992c2a-513e-4837-9594-23411fd42afd@209.38.96.158:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Netherlands 6777
-vless://40992c2a-513e-4837-9594-23411fd42afd@172.232.205.111:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Italy 4962
-vless://40992c2a-513e-4837-9594-23411fd42afd@172.234.205.64:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 6519
-vless://e146fca5-0662-4ccb-88e5-3f33e637e5ee@aws47-0876.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D2uqf63xdk9tl5swm9kh4z3gpg50n1ls0yxl9na87xblizh36a9vqorqat3rdgycg&security=tls&sni=aws47-0876.ir-learn.com&type=ws#Other-United States 9952
-vless://40992c2a-513e-4837-9594-23411fd42afd@172.235.138.106:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 6694
-vless://40992c2a-513e-4837-9594-23411fd42afd@139.59.158.43:443?flow=x26-3-27&encryption=none&fp=chrome&headerType=http&path=%2F&pbk=gPBfmSA6lnQVw-GtlxHF1UdWCfgzD0X2PFWXN2cx12U&security=reality&sid=1536&sni=www.cloudflare.com&spx=%2F9ea5cee1325a33b&support-x25519mlkem768=true&type=tcp#normalx-Germany 9805
-vless://40992c2a-513e-4837-9594-23411fd42afd@174.138.38.180:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 7797
-vless://40992c2a-513e-4837-9594-23411fd42afd@44.232.170.127:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-United States 8469
-vless://40992c2a-513e-4837-9594-23411fd42afd@192.46.223.28:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Canada 6387
-vless://40992c2a-513e-4837-9594-23411fd42afd@157.230.121.129:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Germany 9170
-vless://40992c2a-513e-4837-9594-23411fd42afd@3.74.25.82:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Germany 5075
-vless://40992c2a-513e-4837-9594-23411fd42afd@99.79.36.236:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-Canada 243
-vless://40992c2a-513e-4837-9594-23411fd42afd@172.232.188.141:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 3131
-vless://d1fbb197-1139-4b28-90a5-bbf2c43f009c@s5.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=store.steampowered.com&path=%2Fcpanel%2Fapi%2Flogs%2Fkey%3D9989541654152f1efsf56sefsef2sefse3f&security=tls&sni=s5.ir-learn.com&type=ws#Other-Germany COCO 5242
-vless://40992c2a-513e-4837-9594-23411fd42afd@207.154.193.81:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Germany 2061
-vless://40992c2a-513e-4837-9594-23411fd42afd@15.237.171.163:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-France 6794
-vless://d5c55b67-3495-40f2-986e-7cf756e6addf@s4.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=s4.ir-learn.com&path=%2FCpanel%2Fapi%2Flogs%2Fkey%3D65se4fs85e556s5e5rf6se8r23se16e8fs5se4fsEFSEefffef&security=tls&sni=s4.ir-learn.com&type=ws#Other-Germany zula 6464
+vless://cf140a83-9a10-4ab8-bfd4-9742b9a449e4@aws5.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D65sef1es23f4ef1s6ef4se3f1se5f4s569663639526&security=tls&sni=aws5.ir-learn.com&type=ws#Other-United Kingdom 4353
+vless://40992c2a-513e-4837-9594-23411fd42afd@13.48.77.75:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-Sweden 4549
+vless://cf140a83-9a10-4ab8-bfd4-9742b9a449e4@34.245.156.66:44181?alpn=h2%2Chttp%2F1.1&encryption=none&extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&fp=chrome&host=&mode=auto&path=%2Fcpanel%2Floga%2Fapi%2Fkey%3D88885sef65se6fsef&security=tls&sni=&type=xhttp&x_padding_bytes=100-1000#Other-Ireland 8343
+vless://cf140a83-9a10-4ab8-bfd4-9742b9a449e4@dh4vwwgmsx80v.cloudfront.net:443?path=%2FCpanel%2Flogs%2Fapi%2Fkey65456454564&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=dh4vwwgmsx80v.cloudfront.net#Other-France 5481
+vless://40992c2a-513e-4837-9594-23411fd42afd@157.230.22.162:443?flow=x26-3-27&encryption=none&fp=chrome&headerType=http&path=%2F&pbk=gPBfmSA6lnQVw-GtlxHF1UdWCfgzD0X2PFWXN2cx12U&security=reality&sid=1536&sni=www.cloudflare.com&spx=%2F9ea5cee1325a33b&support-x25519mlkem768=true&type=tcp#normalx-Germany 4882
+vless://cce7ed72-0d9a-47db-82ea-f25ee5ebbf58@aws7.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=&path=%2FCpanel%2Fapi%2Flogs%2Fkey999s6ef6sef545ef3sef32se3fse2ffef63646565656565&security=tls&sni=aws7.ir-learn.com&type=ws#Other-Germany VIP ZONE 8589
+vless://40992c2a-513e-4837-9594-23411fd42afd@165.22.28.10:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Germany 344
+vless://cfbcad48-ee3e-4944-bfcd-a91486039433@34.195.178.149:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D82zx4h448us1am4kxzhh62ir3pqxi9s5biwdti35bdc9wubajyiy8hvbrxbiwup6&security=tls&sni=aws89-bca5.ir-learn.com&type=ws#Other-United States 861
+vless://40992c2a-513e-4837-9594-23411fd42afd@174.138.0.95:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Netherlands 6630
+vless://40992c2a-513e-4837-9594-23411fd42afd@209.97.178.111:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United Kingdom 2010
+vless://40992c2a-513e-4837-9594-23411fd42afd@45.56.83.161:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 6081
+vless://40992c2a-513e-4837-9594-23411fd42afd@168.144.163.93:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Australia 5121
+vless://40992c2a-513e-4837-9594-23411fd42afd@159.223.185.113:443?flow=x26-3-27&encryption=none&fp=chrome&headerType=http&path=%2F&pbk=gPBfmSA6lnQVw-GtlxHF1UdWCfgzD0X2PFWXN2cx12U&security=reality&sid=1536&sni=www.cloudflare.com&spx=%2F9ea5cee1325a33b&support-x25519mlkem768=true&type=tcp#normalx-United States 9175
+vless://40992c2a-513e-4837-9594-23411fd42afd@51.44.147.78:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-France 9572
+vless://40992c2a-513e-4837-9594-23411fd42afd@15.222.102.234:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-Canada 1140
+vless://40992c2a-513e-4837-9594-23411fd42afd@209.97.190.91:443?flow=x26-3-27&encryption=none&fp=chrome&headerType=http&path=%2F&pbk=gPBfmSA6lnQVw-GtlxHF1UdWCfgzD0X2PFWXN2cx12U&security=reality&sid=1536&sni=www.cloudflare.com&spx=%2F9ea5cee1325a33b&support-x25519mlkem768=true&type=tcp#normalx-United Kingdom 286
+vless://40992c2a-513e-4837-9594-23411fd42afd@16.170.0.154:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-Sweden 5900
+vless://40992c2a-513e-4837-9594-23411fd42afd@66.228.54.106:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 8621
+vless://40992c2a-513e-4837-9594-23411fd42afd@134.199.155.244:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Australia 2357
+vless://40992c2a-513e-4837-9594-23411fd42afd@35.181.210.185:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-France 333
+vless://40992c2a-513e-4837-9594-23411fd42afd@18.201.107.57:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-Ireland 3035
+vless://40992c2a-513e-4837-9594-23411fd42afd@3.238.193.69:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-United States 7826
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.232.194.47:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Italy 919
+vless://40992c2a-513e-4837-9594-23411fd42afd@159.89.98.161:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Germany 4844
+vless://40992c2a-513e-4837-9594-23411fd42afd@16.60.113.144:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-United Kingdom 4017
+vless://40992c2a-513e-4837-9594-23411fd42afd@34.241.105.110:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-Ireland 2859
+vless://40992c2a-513e-4837-9594-23411fd42afd@35.177.158.37:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-United Kingdom 4436
+vless://40992c2a-513e-4837-9594-23411fd42afd@104.248.48.172:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 7491
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.232.188.141:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 2031
+vless://40992c2a-513e-4837-9594-23411fd42afd@3.148.188.129:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-United States 7239
+vless://d5c55b67-3495-40f2-986e-7cf756e6addf@s4.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2Fapi%2Flogs%2Fkey%3D65se4fs85e556s5e5rf6se8r23se16e8fs5se4fsEFSEefffef&security=tls&sni=s4.ir-learn.com&type=ws#Other-Germany zula 1425
+vless://40992c2a-513e-4837-9594-23411fd42afd@134.122.103.208:443?flow=x26-3-27&encryption=none&fp=chrome&headerType=http&path=%2F&pbk=gPBfmSA6lnQVw-GtlxHF1UdWCfgzD0X2PFWXN2cx12U&security=reality&sid=1536&sni=www.cloudflare.com&spx=%2F9ea5cee1325a33b&support-x25519mlkem768=true&type=tcp#normalx-United Kingdom 5919
+vless://43080f14-bc62-4c51-bb90-7e6ed77efaf2@3.88.139.140:24715?type=tcp&encryption=none&security=none#Other-United Stated VIP 9601
+vless://40992c2a-513e-4837-9594-23411fd42afd@159.89.54.33:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 1462
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.232.207.139:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Italy 4123
+vless://d5c55b67-3495-40f2-986e-7cf756e6addf@s4.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=s4.ir-learn.com&path=%2FCpanel%2Fapi%2Flogs%2Fkey%3D65se4fs85e556s5e5rf6se8r23se16e8fs5se4fsEFSEefffef&security=tls&sni=s4.ir-learn.com&type=ws#Other-Germany zula 8135
+vless://40992c2a-513e-4837-9594-23411fd42afd@64.225.65.28:443?flow=x26-3-27&encryption=none&fp=chrome&headerType=http&path=%2F&pbk=gPBfmSA6lnQVw-GtlxHF1UdWCfgzD0X2PFWXN2cx12U&security=reality&sid=1536&sni=www.cloudflare.com&spx=%2F9ea5cee1325a33b&support-x25519mlkem768=true&type=tcp#normalx-Netherlands 3775
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.235.138.106:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 3834
+vless://23edfcca-b804-4fbf-a284-f54ca645192c@aws50-3e74.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dpk3lsvv98szjmzteqek4smpkdb6eghc3t74daurnxvxymmwud6aktlnsaictobai&security=tls&sni=aws50-3e74.ir-learn.com&type=ws#Other-Ireland 7369
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.234.116.142:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Sweden 1093
+vless://40992c2a-513e-4837-9594-23411fd42afd@18.130.61.59:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-United Kingdom 4644
+vless://00d1384c-5532-49a5-b993-a5602c788317@18.118.70.147:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dsgn2pxtfey3iyaytezmttrd81wrakrs5bjgvad1qw9bapq5927cxlybcxzi37lmu&security=tls&sni=aws70-1c23.ir-learn.com&type=ws#Other-United States 3557
+vless://cce7ed72-0d9a-47db-82ea-f25ee5ebbf58@aws6.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=&path=%2FCpanel%2Fapi%2Flogs%2Fkey999s6ef6sef545ef3sef32se3fse2ffef63646565656565&security=tls&sni=aws6.ir-learn.com&type=ws#Other-Sweden VIP ZONE 8088
+vless://40992c2a-513e-4837-9594-23411fd42afd@161.35.42.75:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United Kingdom 2281
+vless://1439cc9b-8906-45fc-aff0-205df9826cdf@44.227.253.200:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dlnspu70n21dxyww3i8ka654tpw7fl9i5u5fwsx585nm1fg7m3ndp60rnobzbqgl0&security=tls&sni=aws99-11a7.ir-learn.com&type=ws#Other-United States 7486
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.234.246.125:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 2176
+vless://61d7b154-0477-475c-9a3c-bb5947ffad55@aws26-31bb.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dliodfjh5z6sct8q5vtfstmyphcbpugn4luykgiyf4c9sah378e4egolt19xu3o5g&security=tls&sni=aws26-31bb.ir-learn.com&type=ws#Other-United States 5123
+vless://40992c2a-513e-4837-9594-23411fd42afd@142.93.246.166:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 5097
+vless://40992c2a-513e-4837-9594-23411fd42afd@146.190.25.221:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Netherlands 1173
+vless://40992c2a-513e-4837-9594-23411fd42afd@63.183.231.39:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Germany 1839
+vless://40992c2a-513e-4837-9594-23411fd42afd@35.176.127.236:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-United Kingdom 211
+vless://4bfa418f-34a1-4f2d-bd4e-74e4215b2bce@aws34-4e18.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dzawd7yjzh8f1v0xx5vwyzo63z7q1895wglpaqh208073i5oiikbobhrkapc25mdd&security=tls&sni=aws34-4e18.ir-learn.com&type=ws#Other-United States 6040
+vless://40992c2a-513e-4837-9594-23411fd42afd@54.187.16.62:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-United States 2095
+vless://a6445bc7-0c89-48fb-8e54-800b8b8cd726@16.58.235.2:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D3dslc9p9bra34xpqphjztvq53y7esauoshovnm9dh0asjt15b9in9tfgegmewn12&security=tls&sni=aws61-4b71.ir-learn.com&type=ws#Other-United States 1274
+vless://40992c2a-513e-4837-9594-23411fd42afd@157.245.253.135:443?flow=x26-3-27&encryption=none&fp=chrome&headerType=http&path=%2F&pbk=gPBfmSA6lnQVw-GtlxHF1UdWCfgzD0X2PFWXN2cx12U&security=reality&sid=1536&sni=www.cloudflare.com&spx=%2F9ea5cee1325a33b&support-x25519mlkem768=true&type=tcp#normalx-United States 7245
+vless://d0b92962-b469-47df-845d-2488b7eea9b7@91.107.251.192:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Germany-VIP 8131
+vless://40992c2a-513e-4837-9594-23411fd42afd@139.177.194.148:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Canada 7132
+vless://40992c2a-513e-4837-9594-23411fd42afd@45.79.203.67:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 3769
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.105.8.201:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Canada 3270
+vless://40992c2a-513e-4837-9594-23411fd42afd@15.223.194.140:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-Canada 7278
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.238.175.116:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 2304
+vless://b7d84ac9-1da1-48b2-a543-4ba5cf1bd088@aws31-41e1.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dw5clsx4npucoqzvjr48jg4gghi48y21v920i59ros5yg1okwapnjrykt15zuq86x&security=tls&sni=aws31-41e1.ir-learn.com&type=ws#Other-United Kingdom 4006
+vless://40992c2a-513e-4837-9594-23411fd42afd@144.126.199.221:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United Kingdom 1591
+vless://40992c2a-513e-4837-9594-23411fd42afd@167.71.78.237:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Netherlands 1585
+vless://40992c2a-513e-4837-9594-23411fd42afd@192.53.123.71:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Canada 5046
+vless://40992c2a-513e-4837-9594-23411fd42afd@45.33.55.212:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 7308
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.232.194.47:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Italy 6638
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.239.28.89:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-France 3204
+vless://40992c2a-513e-4837-9594-23411fd42afd@16.59.39.90:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-United States 1873
+vless://40992c2a-513e-4837-9594-23411fd42afd@178.62.47.9:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United Kingdom 7125
+vless://40992c2a-513e-4837-9594-23411fd42afd@209.38.247.119:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Germany 8613
+vless://40992c2a-513e-4837-9594-23411fd42afd@134.209.78.241:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 9544
+vless://40992c2a-513e-4837-9594-23411fd42afd@63.178.130.53:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-Germany 4771
+vless://40992c2a-513e-4837-9594-23411fd42afd@192.241.149.15:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 5957
+vless://40992c2a-513e-4837-9594-23411fd42afd@66.228.56.94:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 6374
+vless://40992c2a-513e-4837-9594-23411fd42afd@176.34.209.203:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Ireland 7940
+vless://40992c2a-513e-4837-9594-23411fd42afd@159.65.22.196:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United Kingdom 6375
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.238.50.22:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 7172
+vless://40992c2a-513e-4837-9594-23411fd42afd@104.248.192.231:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Netherlands 7250
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.239.163.217:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 8564
+vless://40992c2a-513e-4837-9594-23411fd42afd@18.194.187.76:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Germany 8743
+vless://40992c2a-513e-4837-9594-23411fd42afd@15.224.125.188:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-France 526
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.232.181.150:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 621
+vless://40992c2a-513e-4837-9594-23411fd42afd@3.231.26.212:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-United States 7200
+vless://576e7234-470e-4fef-b094-6d1ddad49d35@aws49-1d3e.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Da6v18wfw23q4e7e60juzjt2nhfqre1mh0ak05aw5egfkeezk1p598t4orqyylbyo&security=tls&sni=aws49-1d3e.ir-learn.com&type=ws#Other-United Kingdom 2609
+vless://40992c2a-513e-4837-9594-23411fd42afd@77.112.230.120:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-United States 2666
+vless://40992c2a-513e-4837-9594-23411fd42afd@34.255.48.140:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Ireland 6343
+vless://4577e3b6-2d76-4612-988c-d197d256348f@3.125.248.13:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dlrty4pr72a2if0jgdl82tv3safyc3e3u74bmpvjjgzjxynyv1kitozkaxo4jh0xi&security=tls&sni=aws64-2216.ir-learn.com&type=ws#Other-Germany 1260
+vless://40992c2a-513e-4837-9594-23411fd42afd@165.22.123.222:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United Kingdom 2147
+vless://40992c2a-513e-4837-9594-23411fd42afd@74.207.252.239:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 1640
+vless://40992c2a-513e-4837-9594-23411fd42afd@13.61.242.179:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Sweden 8710
+vless://40992c2a-513e-4837-9594-23411fd42afd@167.172.37.58:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Netherlands 2447
+vless://40992c2a-513e-4837-9594-23411fd42afd@3.76.102.13:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Germany 6532
+vless://40992c2a-513e-4837-9594-23411fd42afd@54.188.207.246:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-United States 8456
+vless://e146fca5-0662-4ccb-88e5-3f33e637e5ee@aws47-0876.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D2uqf63xdk9tl5swm9kh4z3gpg50n1ls0yxl9na87xblizh36a9vqorqat3rdgycg&security=tls&sni=aws47-0876.ir-learn.com&type=ws#Other-Sweden 8534
+vless://40992c2a-513e-4837-9594-23411fd42afd@178.128.149.206:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 8540
+vless://40992c2a-513e-4837-9594-23411fd42afd@13.36.171.228:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-France 7331
+vless://40992c2a-513e-4837-9594-23411fd42afd@68.183.116.199:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 9944
+vless://01a020fd-22a3-4684-9022-3df41b6b17ef@3.96.230.43:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dtb3icqwbp0sb5edcfc6u6ggbsvq4hlzpfearwptb5u5gzjkzkvtc2qqd9ymsnftc&security=tls&sni=aws93-89e0.ir-learn.com&type=ws#Other-Canada 826
+vless://40992c2a-513e-4837-9594-23411fd42afd@139.59.158.43:443?flow=x26-3-27&encryption=none&fp=chrome&headerType=http&path=%2F&pbk=gPBfmSA6lnQVw-GtlxHF1UdWCfgzD0X2PFWXN2cx12U&security=reality&sid=1536&sni=www.cloudflare.com&spx=%2F9ea5cee1325a33b&support-x25519mlkem768=true&type=tcp#normalx-Germany 1687
+vless://40992c2a-513e-4837-9594-23411fd42afd@209.38.247.119:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Germany 5914
+vless://40992c2a-513e-4837-9594-23411fd42afd@157.245.138.37:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 5325
+vless://40992c2a-513e-4837-9594-23411fd42afd@98.87.226.122:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-United States 629
+vless://40992c2a-513e-4837-9594-23411fd42afd@174.138.39.19:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 4407
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.236.254.6:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 4708
+vless://40992c2a-513e-4837-9594-23411fd42afd@138.68.161.10:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United Kingdom 1980
+vless://40992c2a-513e-4837-9594-23411fd42afd@13.62.136.217:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Sweden 7536
+vless://40992c2a-513e-4837-9594-23411fd42afd@142.93.253.15:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 6181
+vless://40992c2a-513e-4837-9594-23411fd42afd@3.96.151.62:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Canada 7572
+vless://d0b92962-b469-47df-845d-2488b7eea9b7@91.107.241.207:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Germany-VIP 6870
+vless://40992c2a-513e-4837-9594-23411fd42afd@137.184.16.178:443?flow=x26-3-27&encryption=none&fp=chrome&headerType=http&path=%2F&pbk=gPBfmSA6lnQVw-GtlxHF1UdWCfgzD0X2PFWXN2cx12U&security=reality&sid=1536&sni=www.cloudflare.com&spx=%2F9ea5cee1325a33b&support-x25519mlkem768=true&type=tcp#normalx-United States 9902
+vless://40992c2a-513e-4837-9594-23411fd42afd@138.68.149.37:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United Kingdom 2373
+vless://40992c2a-513e-4837-9594-23411fd42afd@134.199.157.143:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Australia 493
+vless://40992c2a-513e-4837-9594-23411fd42afd@176.34.209.203:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-Ireland 5426
+vless://50a6b5fc-c9f5-47f3-a419-d5f130afc5d9@aws14-9484.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dy9vfh21uzkfvkfxtlfcss1mluazir9oayifp75107obquqkjrtf9zgz3m4h97dji&security=tls&sni=aws14-9484.ir-learn.com&type=ws#Other-Ireland 6047
+vless://40992c2a-513e-4837-9594-23411fd42afd@63.180.125.59:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Germany 8423
+vless://40992c2a-513e-4837-9594-23411fd42afd@34.213.134.41:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-United States 6072
+vless://40992c2a-513e-4837-9594-23411fd42afd@18.221.240.10:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-United States 9059
+vless://40992c2a-513e-4837-9594-23411fd42afd@16.171.115.0:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-Sweden 4950
+vless://40992c2a-513e-4837-9594-23411fd42afd@139.59.148.218:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Germany 7652
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.239.147.241:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 1839
+vless://40992c2a-513e-4837-9594-23411fd42afd@139.177.198.92:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Canada 2904
+vless://9461c147-6ba3-47bb-b8e8-e613a7b8c83d@13.61.54.216:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D81tvc251bczlqsyat5uoi4wzp5ugvtwvrky0sim2bh2k4cy9jdj7yts7je7a3f5b&security=tls&sni=aws74-ee2f.ir-learn.com&type=ws#Other-United States 1878
+vless://40992c2a-513e-4837-9594-23411fd42afd@164.90.195.172:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Netherlands 4722
+vless://d0b92962-b469-47df-845d-2488b7eea9b7@91.107.241.221:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Germany-VIP 6738
+vless://40992c2a-513e-4837-9594-23411fd42afd@23.20.80.180:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-United States 6836
+vless://40992c2a-513e-4837-9594-23411fd42afd@35.176.67.88:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-United Kingdom 3027
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.239.68.96:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 4645
+vless://40992c2a-513e-4837-9594-23411fd42afd@3.11.24.19:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-United Kingdom 3937
+vless://40992c2a-513e-4837-9594-23411fd42afd@15.237.171.163:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-France 689
+vless://d1fbb197-1139-4b28-90a5-bbf2c43f009c@s5.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=tgju.org&path=%2Fcpanel%2Fapi%2Flogs%2Fkey%3D9989541654152f1efsf56sefsef2sefse3f&security=tls&sni=s5.ir-learn.com&type=ws#Other-Germany COCO 1746
+vless://de540c1c-2dcc-4cba-b0df-686a2bc5e34e@aws4874-cc70.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Ddv04qpmeqqqov2yifbn878uzomifmo9nst1mecu6kjhw90v19od0y3z6b8h7c3n0&security=tls&sni=aws4874-cc70.ir-learn.com&type=ws#Other-France 7194
+vless://40992c2a-513e-4837-9594-23411fd42afd@64.226.102.212:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Germany 2113
+vless://40992c2a-513e-4837-9594-23411fd42afd@3.8.224.143:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-United Kingdom 1135
+vless://40992c2a-513e-4837-9594-23411fd42afd@134.122.56.247:443?flow=x26-3-27&encryption=none&fp=chrome&headerType=http&path=%2F&pbk=gPBfmSA6lnQVw-GtlxHF1UdWCfgzD0X2PFWXN2cx12U&security=reality&sid=1536&sni=www.cloudflare.com&spx=%2F9ea5cee1325a33b&support-x25519mlkem768=true&type=tcp#normalx-Netherlands 2822
+vless://40992c2a-513e-4837-9594-23411fd42afd@51.200.100.123:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-United Kingdom 4561
+vless://40992c2a-513e-4837-9594-23411fd42afd@147.182.137.137:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 7992
+vless://40992c2a-513e-4837-9594-23411fd42afd@104.248.227.130:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 1560
+vless://40992c2a-513e-4837-9594-23411fd42afd@167.172.158.111:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 9188
+vless://40992c2a-513e-4837-9594-23411fd42afd@45.56.83.161:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 2571
+vless://40992c2a-513e-4837-9594-23411fd42afd@157.245.88.215:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 5909
+vless://e3824a33-2418-46b2-9e0a-2bc5eb88029b@aws33-a931.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dv04oed9stq69wgms8ddlo4pd7zd9wtsfwfozm8k90vvu2xf1goi4li62m9ed2ezt&security=tls&sni=aws33-a931.ir-learn.com&type=ws#Other-France 4196
+vless://40992c2a-513e-4837-9594-23411fd42afd@3.133.136.226:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-United States 5551
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.232.214.118:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Italy 5453
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.239.68.179:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 9060
+vless://40992c2a-513e-4837-9594-23411fd42afd@16.61.114.223:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-United Kingdom 5905
+vless://40992c2a-513e-4837-9594-23411fd42afd@3.99.108.17:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Canada 6578
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.238.48.210:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 6912
+vless://40992c2a-513e-4837-9594-23411fd42afd@167.71.18.169:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 3929
+vless://40992c2a-513e-4837-9594-23411fd42afd@18.201.107.57:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Ireland 7491
+vless://40992c2a-513e-4837-9594-23411fd42afd@15.237.116.128:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-France 4807
+vless://40992c2a-513e-4837-9594-23411fd42afd@64.225.110.223:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Germany 1173
+vless://40992c2a-513e-4837-9594-23411fd42afd@165.227.227.102:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United Kingdom 3889
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.235.52.77:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 958
+vless://40992c2a-513e-4837-9594-23411fd42afd@13.40.72.22:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-United Kingdom 5185
+vless://117a1ac9-67ed-4857-afe0-b71e36df2e1c@aws12-4383.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dsw7wa5hd23h6tpdg5zyyjhz29te2p1kubcufs7bati9w26sxmad21onibouzqu39&security=tls&sni=aws12-4383.ir-learn.com&type=ws#Other-Canada 1757
+vless://40992c2a-513e-4837-9594-23411fd42afd@164.92.154.131:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Netherlands 643
+vless://40992c2a-513e-4837-9594-23411fd42afd@13.36.120.33:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-France 675
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.233.41.76:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Netherlands 2953
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.105.77.194:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Germany 6094
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.232.193.17:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Italy 6879
+vless://40992c2a-513e-4837-9594-23411fd42afd@16.60.113.144:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-United Kingdom 2255
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.235.138.218:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 6961
+vless://40992c2a-513e-4837-9594-23411fd42afd@51.200.34.118:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-United Kingdom 8049
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.233.155.173:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 628
+vless://40992c2a-513e-4837-9594-23411fd42afd@104.248.95.69:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Netherlands 8372
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.236.234.13:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 7109
+vless://40992c2a-513e-4837-9594-23411fd42afd@63.180.125.59:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-Germany 9185
+vless://40992c2a-513e-4837-9594-23411fd42afd@15.237.116.128:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-France 3815
+vless://40992c2a-513e-4837-9594-23411fd42afd@35.179.145.179:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-United Kingdom 4815
+vless://40992c2a-513e-4837-9594-23411fd42afd@157.245.84.78:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 1856
+vless://40992c2a-513e-4837-9594-23411fd42afd@3.98.13.230:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Canada 9493
+vless://40992c2a-513e-4837-9594-23411fd42afd@56.228.112.82:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Sweden 2157
+vless://83462587-b25b-4e4d-87a7-ee1448988a1e@23.21.78.224:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Drltll99a13k00m7bheqvv96kw69ce6jxp3vtjtsmb5aai8hjvle4bqz5h5jqm9t3&security=tls&sni=aws98-e05a.ir-learn.com&type=ws#Other-United States 2722
+vless://cf140a83-9a10-4ab8-bfd4-9742b9a449e4@aws1.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D65sef1es23f4ef1s6ef4se3f1se5f4s569663639526&security=tls&sni=aws1.ir-learn.com&type=ws#Other-Germany vip zone 7368
+vless://d0b92962-b469-47df-845d-2488b7eea9b7@91.107.242.101:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Germany-VIP 1207
+vless://40992c2a-513e-4837-9594-23411fd42afd@3.96.126.136:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Canada 5095
+vless://40992c2a-513e-4837-9594-23411fd42afd@52.16.58.116:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-Ireland 7650
+vless://40992c2a-513e-4837-9594-23411fd42afd@167.172.46.57:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Netherlands 1646
+vless://f2024a2f-ad06-4c46-bf21-3b0e67e8553a@54.69.122.218:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dtiraoyionnfi23cdexnf3e7iapmr2r0k3rttrrcwbn76u5r8u46kh4neu1hk9nzj&security=tls&sni=aws90-d382.ir-learn.com&type=ws#Other-United States 2949
+vless://d1fbb197-1139-4b28-90a5-bbf2c43f009c@s5.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=store.steampowered.com&path=%2Fcpanel%2Fapi%2Flogs%2Fkey%3D9989541654152f1efsf56sefsef2sefse3f&security=tls&sni=s5.ir-learn.com&type=ws#Other-Germany COCO 7664
+vless://40992c2a-513e-4837-9594-23411fd42afd@159.223.235.40:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Netherlands 7352
+vless://e1332474-ccd2-4d25-a847-a9f5a8ee9b15@aws30-0e86.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D0vfolshpw45gh4kzp3y6ptrtvy6bbc8lpt7u1ougrib4t6iu7psrl2qv5kmvfa62&security=tls&sni=aws30-0e86.ir-learn.com&type=ws#Other-Canada 9323
+vless://cf140a83-9a10-4ab8-bfd4-9742b9a449e4@[2a05:d018:15c3:8100:c390:88ec:eef9:b1cf]:14497?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-Ireland VIP 8149
+vless://40992c2a-513e-4837-9594-23411fd42afd@15.222.121.89:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-Canada 7386
+vless://519e8e3c-02ea-4892-89ef-1fc0e45a870f@52.208.54.184:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D84u16tuskoopq8ttmjv6g8p06wqr2vk93egu5lumd36xaaed3k0fra5tbn1jw7jl&security=tls&sni=aws86-5b6e.ir-learn.com&type=ws#Other-Ireland 224
+vless://40992c2a-513e-4837-9594-23411fd42afd@104.248.164.33:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United Kingdom 2799
+vless://40992c2a-513e-4837-9594-23411fd42afd@206.189.124.55:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United Kingdom 8005
+vless://40992c2a-513e-4837-9594-23411fd42afd@165.232.88.193:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Netherlands 6543
+vless://40992c2a-513e-4837-9594-23411fd42afd@209.38.230.118:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Germany 3697
+vless://40992c2a-513e-4837-9594-23411fd42afd@161.35.80.171:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Netherlands 4079
+vless://40992c2a-513e-4837-9594-23411fd42afd@3.99.108.17:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-Canada 2164
+vless://40992c2a-513e-4837-9594-23411fd42afd@3.72.85.212:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-Germany 4016
+vless://40992c2a-513e-4837-9594-23411fd42afd@56.228.124.147:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-Sweden 5194
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.239.4.241:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-France 2493
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.233.60.244:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Netherlands 6062
+vless://40992c2a-513e-4837-9594-23411fd42afd@138.197.185.155:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Germany 9451
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.233.147.75:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 5426
+vless://40992c2a-513e-4837-9594-23411fd42afd@170.64.229.67:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Australia 2935
+vless://40992c2a-513e-4837-9594-23411fd42afd@51.44.118.93:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-France 862
+vless://80e679e1-36ba-4f0d-a0b6-6f14674e18ef@aws13-e282.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dvrfwk2xglf1to2yeuv6ggwo0ggznutl7ispy8ryea339666zop3s3mqxf8x1feuh&security=tls&sni=aws13-e282.ir-learn.com&type=ws#Other-United Kingdom 3890
+vless://40992c2a-513e-4837-9594-23411fd42afd@44.250.91.146:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-United States 5313
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.232.187.233:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 2755
+vless://40992c2a-513e-4837-9594-23411fd42afd@63.186.195.120:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Germany 2985
+vless://40992c2a-513e-4837-9594-23411fd42afd@18.201.181.185:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Ireland 4820
+vless://40992c2a-513e-4837-9594-23411fd42afd@104.248.95.69:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Netherlands 1556
+vless://40992c2a-513e-4837-9594-23411fd42afd@159.89.25.18:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Germany 8485
+vless://40992c2a-513e-4837-9594-23411fd42afd@15.156.108.35:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-Canada 404
+vless://40992c2a-513e-4837-9594-23411fd42afd@99.79.161.91:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Canada 3309
+vless://40992c2a-513e-4837-9594-23411fd42afd@45.79.137.209:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 2447
+vless://40992c2a-513e-4837-9594-23411fd42afd@35.181.210.185:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-France 5634
+vless://40992c2a-513e-4837-9594-23411fd42afd@16.170.172.51:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Sweden 6651
+vless://40992c2a-513e-4837-9594-23411fd42afd@45.79.198.123:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 7461
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.239.4.105:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-France 459
+vless://40992c2a-513e-4837-9594-23411fd42afd@3.146.150.90:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-United States 3505
+vless://40992c2a-513e-4837-9594-23411fd42afd@54.71.100.125:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-United States 6190
+vless://40992c2a-513e-4837-9594-23411fd42afd@98.87.226.122:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-United States 3808
+vless://40992c2a-513e-4837-9594-23411fd42afd@170.64.227.43:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Australia 9734
+vless://d0b92962-b469-47df-845d-2488b7eea9b7@91.107.191.57:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-Germany-VIP 3671
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.233.178.92:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 6694
+vless://40992c2a-513e-4837-9594-23411fd42afd@165.245.220.225:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Germany 3801
+vless://40992c2a-513e-4837-9594-23411fd42afd@168.144.171.149:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Australia 9648
+vless://d0b92962-b469-47df-845d-2488b7eea9b7@91.107.249.125:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-Germany-VIP 4141
+vless://40992c2a-513e-4837-9594-23411fd42afd@3.66.29.150:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-Germany 4618
+vless://40992c2a-513e-4837-9594-23411fd42afd@63.190.74.176:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Germany 7443
+vless://40992c2a-513e-4837-9594-23411fd42afd@142.93.47.202:443?flow=x26-3-27&encryption=none&fp=chrome&headerType=http&path=%2F&pbk=gPBfmSA6lnQVw-GtlxHF1UdWCfgzD0X2PFWXN2cx12U&security=reality&sid=1536&sni=www.cloudflare.com&spx=%2F9ea5cee1325a33b&support-x25519mlkem768=true&type=tcp#normalx-United Kingdom 3711
+vless://40992c2a-513e-4837-9594-23411fd42afd@44.250.91.146:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-United States 1960
+vless://40992c2a-513e-4837-9594-23411fd42afd@3.216.95.253:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-United States 9384
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.234.140.249:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 9708
+vless://40992c2a-513e-4837-9594-23411fd42afd@3.255.148.73:443?flow=x26-3-27&encryption=none&fp=chrome&headerType=http&path=%2F&pbk=gPBfmSA6lnQVw-GtlxHF1UdWCfgzD0X2PFWXN2cx12U&security=reality&sid=1536&sni=www.cloudflare.com&spx=%2F9ea5cee1325a33b&support-x25519mlkem768=true&type=tcp#Other-Ireland 7957
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.238.224.30:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Italy 5151
+vless://40992c2a-513e-4837-9594-23411fd42afd@142.93.205.7:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 3941
+vless://40992c2a-513e-4837-9594-23411fd42afd@198.199.71.44:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 3477
+vless://40992c2a-513e-4837-9594-23411fd42afd@68.183.141.157:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 6507
+vless://40992c2a-513e-4837-9594-23411fd42afd@104.248.50.231:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 3419
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.239.19.177:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-France 5385
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.236.241.180:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 9798
+vless://40992c2a-513e-4837-9594-23411fd42afd@178.62.47.9:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United Kingdom 1124
+vless://40992c2a-513e-4837-9594-23411fd42afd@157.245.38.119:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United Kingdom 5027
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.239.110.180:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United Kingdom 1537
+vless://3a645300-8cde-48dc-88a5-87a88d71c840@63.181.66.196:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dwhdwcbc1jnubuu0g5daw747yfgd997mecjyp0m6zlj2c7534r7j9ix84wnb9c48u&security=tls&sni=aws73-3bc3.ir-learn.com&type=ws#Other-Germany 9630
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.236.241.180:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 5473
+vless://40992c2a-513e-4837-9594-23411fd42afd@67.205.171.176:443?flow=x26-3-27&encryption=none&fp=chrome&headerType=http&path=%2F&pbk=gPBfmSA6lnQVw-GtlxHF1UdWCfgzD0X2PFWXN2cx12U&security=reality&sid=1536&sni=www.cloudflare.com&spx=%2F9ea5cee1325a33b&support-x25519mlkem768=true&type=tcp#normalx-United States 5990
+vless://9461c147-6ba3-47bb-b8e8-e613a7b8c83d@13.61.54.216:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D81tvc251bczlqsyat5uoi4wzp5ugvtwvrky0sim2bh2k4cy9jdj7yts7je7a3f5b&security=tls&sni=aws74-ee2f.ir-learn.com&type=ws#Other-Germany 3108
+vless://d3e4984d-fe85-4679-b2d3-93011396240e@35.181.143.98:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dlrp0kmtx9wtpghd72iv7e7tez6k7ygux2dccqipz97fyo0qrcmwxwgyj3ilb7ffq&security=tls&sni=aws78-a9d9.ir-learn.com&type=ws#Other-France 9267
+vless://37c493f4-8795-41a0-a191-5d68ca6e77d9@18.171.40.187:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dv3qbgjxggpao79g89t421sf42fwhq186lfg9z5kg70vtwpq81u7adxaup7uk7kue&security=tls&sni=aws58-c902.ir-learn.com&type=ws#Other-United Kingdom 7160
+vless://40992c2a-513e-4837-9594-23411fd42afd@157.245.65.124:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Netherlands 6903
+vless://40992c2a-513e-4837-9594-23411fd42afd@56.228.124.147:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Sweden 3747
+vless://40992c2a-513e-4837-9594-23411fd42afd@170.64.175.180:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Australia 769
+vless://40992c2a-513e-4837-9594-23411fd42afd@165.232.87.171:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Netherlands 3148
+vless://40992c2a-513e-4837-9594-23411fd42afd@165.22.123.222:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United Kingdom 8567
+vless://d0b92962-b469-47df-845d-2488b7eea9b7@91.107.246.81:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-Germany-VIP 7611
+vless://3ef6bee2-dfba-4f2f-8248-885178ac17e4@63.33.112.153:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv&security=tls&sni=aws95-03d6.ir-learn.com&type=ws#Other-Ireland 69
+vless://d0b92962-b469-47df-845d-2488b7eea9b7@91.107.241.221:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-Germany-VIP 918
+vless://40992c2a-513e-4837-9594-23411fd42afd@174.138.9.87:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Netherlands 8066
+vless://40992c2a-513e-4837-9594-23411fd42afd@15.222.121.89:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Canada 4434
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.234.140.181:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 5869
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.234.247.87:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 9256
+vless://40992c2a-513e-4837-9594-23411fd42afd@45.79.160.8:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 9618
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.236.254.220:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 2548
+vless://40992c2a-513e-4837-9594-23411fd42afd@3.125.53.86:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-Germany 8310
+vless://40992c2a-513e-4837-9594-23411fd42afd@50.116.45.215:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 304
+vless://40992c2a-513e-4837-9594-23411fd42afd@206.189.21.215:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United Kingdom 5635
+vless://e9850fa0-43dc-4a0e-8514-21899c0e9c6c@3.132.4.200:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dsc9vuxhlrdzbyejjg4admg0e3qjpoa0ktbuicwo2xr2cqhfv83ikyhiiklzz04k4&security=tls&sni=aws88-ab42.ir-learn.com&type=ws#Other-United States 8528
+vless://40992c2a-513e-4837-9594-23411fd42afd@13.42.154.4:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-United Kingdom 7856
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.233.147.24:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 5570
+vless://40992c2a-513e-4837-9594-23411fd42afd@15.157.117.183:443?flow=x26-3-27&encryption=none&fp=chrome&headerType=http&path=%2F&pbk=gPBfmSA6lnQVw-GtlxHF1UdWCfgzD0X2PFWXN2cx12U&security=reality&sid=1536&sni=www.cloudflare.com&spx=%2F9ea5cee1325a33b&support-x25519mlkem768=true&type=tcp#Other-Canada 2787
+vless://40992c2a-513e-4837-9594-23411fd42afd@45.79.198.123:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 1330
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.232.188.141:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 4511
+vless://40992c2a-513e-4837-9594-23411fd42afd@144.126.205.44:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United Kingdom 6314
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.238.115.142:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Germany 2014
+vless://40992c2a-513e-4837-9594-23411fd42afd@18.199.97.40:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Germany 2531
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.235.52.77:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 6649
+vless://40992c2a-513e-4837-9594-23411fd42afd@146.190.210.109:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 6712
+vless://40992c2a-513e-4837-9594-23411fd42afd@18.201.89.255:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-Ireland 9753
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.233.147.75:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 4814
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.232.181.150:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 3517
+vless://63c3eab5-4333-463c-aaff-e2b1dfbadad5@13.61.204.146:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Du8zmbhdn7zk43f552yzlxctyfd50wgzy5g0hp8amn01wxgymuu39vsvqvvpdot3n&security=tls&sni=aws92-a1f3.ir-learn.com&type=ws#Other-Sweden 341
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.232.205.111:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Italy 7081
+vless://9bb60a55-550c-4f26-9001-43f29bb42403@aws15-5420.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D1fn3x9r9bo72lhy4srzg6vsccy7z2yjsrqv25g3wu6x94qn99m9mozlir52fhh3r&security=tls&sni=aws15-5420.ir-learn.com&type=ws#Other-France 4837
+vless://40992c2a-513e-4837-9594-23411fd42afd@208.68.36.179:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 5436
+vless://e8ccdbfc-4e62-483c-b3d9-12e3672e4dc7@13.135.99.132:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dixzpnjejbl23403vkl40131ca50ddvdoknsfj9hewute4rhxutea4x0ryu8iog31&security=tls&sni=aws76-38f1.ir-learn.com&type=ws#Other-United Kingdom 8880
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.232.174.4:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 179
+vless://40992c2a-513e-4837-9594-23411fd42afd@165.227.234.203:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United Kingdom 6687
+vless://40992c2a-513e-4837-9594-23411fd42afd@161.35.168.120:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United Kingdom 2399
+vless://40992c2a-513e-4837-9594-23411fd42afd@64.227.36.29:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United Kingdom 201
+vless://40992c2a-513e-4837-9594-23411fd42afd@100.61.178.18:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-United States 2049
+vless://40992c2a-513e-4837-9594-23411fd42afd@44.232.119.195:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-United States 4380
+vless://8ebb90ec-bc3e-4a67-b230-040cb9fd2229@aws23-5f99.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dzeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu&security=tls&sni=aws23-5f99.ir-learn.com&type=ws#Other-Ireland 2264
+vless://40992c2a-513e-4837-9594-23411fd42afd@144.126.199.221:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United Kingdom 9557
+vless://40992c2a-513e-4837-9594-23411fd42afd@51.44.118.93:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-France 5894
+vless://d5327df8-911b-446a-aa9c-7d1b7cbdd5c5@aws19-07a9.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D121pcsquojq300eem9vs7jsozo44rcyraoy6kqg9454d8swa8s0t36za4gvm31p8&security=tls&sni=aws19-07a9.ir-learn.com&type=ws#Other-Germany 2687
+vless://40992c2a-513e-4837-9594-23411fd42afd@3.127.214.135:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-Germany 317
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.235.166.254:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Netherlands 63
+vless://d0b92962-b469-47df-845d-2488b7eea9b7@91.107.244.229:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-Germany-VIP 1532
+vless://40992c2a-513e-4837-9594-23411fd42afd@13.49.224.236:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-Sweden 3778
+vless://40992c2a-513e-4837-9594-23411fd42afd@3.129.217.103:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-United States 5186
+vless://40992c2a-513e-4837-9594-23411fd42afd@209.38.81.109:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Australia 5767
+vless://40992c2a-513e-4837-9594-23411fd42afd@18.215.15.1:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-United States 4684
+vless://40992c2a-513e-4837-9594-23411fd42afd@165.232.96.83:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United Kingdom 2454
+vless://40992c2a-513e-4837-9594-23411fd42afd@13.185.75.183:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-United States 5526
+vless://40992c2a-513e-4837-9594-23411fd42afd@35.183.109.14:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-Canada 3176
+vless://40992c2a-513e-4837-9594-23411fd42afd@159.89.98.161:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Germany 1548
+vless://40992c2a-513e-4837-9594-23411fd42afd@46.101.90.35:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United Kingdom 3758
+vless://40992c2a-513e-4837-9594-23411fd42afd@146.190.237.58:443?flow=x26-3-27&encryption=none&fp=chrome&headerType=http&path=%2F&pbk=gPBfmSA6lnQVw-GtlxHF1UdWCfgzD0X2PFWXN2cx12U&security=reality&sid=1536&sni=www.cloudflare.com&spx=%2F9ea5cee1325a33b&support-x25519mlkem768=true&type=tcp#normalx-Netherlands 3110
+vless://40992c2a-513e-4837-9594-23411fd42afd@13.185.75.8:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-United States 8777
+vless://40992c2a-513e-4837-9594-23411fd42afd@13.49.224.236:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Sweden 2258
+vless://40992c2a-513e-4837-9594-23411fd42afd@23.239.27.253:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 1741
+vless://8fc5c745-cc94-42f1-b162-9e8c58701ec7@99.80.253.204:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D93oaeyj82gnu3lseylb0alyufcqsxq6c3rvq4nqa7d5h5uko9ghqlyxfce24opag&security=tls&sni=aws59-8a46.ir-learn.com&type=ws#Other-Ireland 567
+vless://40992c2a-513e-4837-9594-23411fd42afd@15.175.2.168:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Canada 4435
+vless://40992c2a-513e-4837-9594-23411fd42afd@16.55.56.121:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Canada 4189
+vless://40992c2a-513e-4837-9594-23411fd42afd@3.146.171.221:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-United States 5459
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.233.60.244:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Netherlands 4161
+vless://40992c2a-513e-4837-9594-23411fd42afd@144.126.207.120:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United Kingdom 9795
+vless://dc928b4f-eb57-4323-922f-431402cfb5b6@aws22-55f9.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dkpstb9kellqitkw6ozatix4tljfm503fbha83r6ei3jcc7me00zz1p285s2kphdj&security=tls&sni=aws22-55f9.ir-learn.com&type=ws#Other-United Kingdom 8743
+vless://40992c2a-513e-4837-9594-23411fd42afd@146.190.210.109:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 8669
+vless://40992c2a-513e-4837-9594-23411fd42afd@144.126.203.197:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United Kingdom 9883
+vless://40992c2a-513e-4837-9594-23411fd42afd@142.93.138.226:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Netherlands 4572
+vless://40992c2a-513e-4837-9594-23411fd42afd@45.79.137.209:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 2504
+vless://40992c2a-513e-4837-9594-23411fd42afd@137.184.60.251:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 7703
+vless://40992c2a-513e-4837-9594-23411fd42afd@16.16.185.237:443?flow=x26-3-27&encryption=none&fp=chrome&headerType=http&path=%2F&pbk=gPBfmSA6lnQVw-GtlxHF1UdWCfgzD0X2PFWXN2cx12U&security=reality&sid=1536&sni=www.cloudflare.com&spx=%2F9ea5cee1325a33b&support-x25519mlkem768=true&type=tcp#Other-Sweden 41
+vless://6e9bebf5-3f3a-416f-92d5-2fc4b8efd2c7@52.57.16.36:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dp6gd82z7ly9k75naao579xp8judpeaomwrclrspc7685asj0nvzqgcdzusasf751&security=tls&sni=aws91-5980.ir-learn.com&type=ws#Other-Germany 2716
+vless://40992c2a-513e-4837-9594-23411fd42afd@159.65.88.4:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United Kingdom 9485
+vless://40992c2a-513e-4837-9594-23411fd42afd@137.184.135.187:443?flow=x26-3-27&encryption=none&fp=chrome&headerType=http&path=%2F&pbk=gPBfmSA6lnQVw-GtlxHF1UdWCfgzD0X2PFWXN2cx12U&security=reality&sid=1536&sni=www.cloudflare.com&spx=%2F9ea5cee1325a33b&support-x25519mlkem768=true&type=tcp#normalx-United States 6321
+vless://40992c2a-513e-4837-9594-23411fd42afd@51.24.41.193:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-United Kingdom 6092
+vless://535dc4e2-6a46-423e-9dd8-256fbd31d1c6@aws27-a0b2.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dqy790m4udxr3zizd2jr4b3wit3n2cvwa7oqpyvn4a43sojmxeggxy1s1m0x1si60&security=tls&sni=aws27-a0b2.ir-learn.com&type=ws#Other-United States 6259
+vless://40992c2a-513e-4837-9594-23411fd42afd@3.76.102.13:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-Germany 9559
+vless://40992c2a-513e-4837-9594-23411fd42afd@167.172.33.192:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Netherlands 7624
+vless://9dd9257b-60a9-4f6d-82e8-a24674aa1f86@52.210.159.34:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Ds6878jcbfkaf2q39dlkwta071mrl6pbbxw5hb2oaq6h7g804vabf3w64ztw4y8vg&security=tls&sni=aws77-6ead.ir-learn.com&type=ws#Other-Ireland 4527
+vless://40992c2a-513e-4837-9594-23411fd42afd@64.226.82.250:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Germany 2240
+vless://40992c2a-513e-4837-9594-23411fd42afd@45.79.203.68:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 8195
+vless://40992c2a-513e-4837-9594-23411fd42afd@3.141.130.178:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-United States 7883
+vless://7044c50d-2ff7-4f42-9351-1f7f99aaa886@aws37-7f78.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D93bwal29a9dj081wvyj2xozv67e61f35l7cnelgx38veetbizrlzowwy069i4xbg&security=tls&sni=aws37-7f78.ir-learn.com&type=ws#Other-Germany 1720
+vless://40992c2a-513e-4837-9594-23411fd42afd@201.79.1.228:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Germany 5355
+vless://40992c2a-513e-4837-9594-23411fd42afd@35.181.200.139:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-France 6506
+vless://40992c2a-513e-4837-9594-23411fd42afd@18.132.114.67:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-United Kingdom 576
+vless://40992c2a-513e-4837-9594-23411fd42afd@206.189.8.108:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Netherlands 3518
+vless://40992c2a-513e-4837-9594-23411fd42afd@3.136.234.100:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-United States 8964
+vless://40992c2a-513e-4837-9594-23411fd42afd@161.35.16.190:443?flow=x26-3-27&encryption=none&fp=chrome&headerType=http&path=%2F&pbk=gPBfmSA6lnQVw-GtlxHF1UdWCfgzD0X2PFWXN2cx12U&security=reality&sid=1536&sni=www.cloudflare.com&spx=%2F9ea5cee1325a33b&support-x25519mlkem768=true&type=tcp#normalx-Germany 6056
+vless://40992c2a-513e-4837-9594-23411fd42afd@165.22.87.3:443?flow=x26-3-27&encryption=none&fp=chrome&headerType=http&path=%2F&pbk=gPBfmSA6lnQVw-GtlxHF1UdWCfgzD0X2PFWXN2cx12U&security=reality&sid=1536&sni=www.cloudflare.com&spx=%2F9ea5cee1325a33b&support-x25519mlkem768=true&type=tcp#normalx-Germany 3029
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.239.68.96:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 5526
+vless://40992c2a-513e-4837-9594-23411fd42afd@3.235.14.204:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-United States 7439
+vless://40992c2a-513e-4837-9594-23411fd42afd@170.64.131.111:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Australia 7699
+vless://40992c2a-513e-4837-9594-23411fd42afd@167.172.160.98:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Germany 5610
+vless://40992c2a-513e-4837-9594-23411fd42afd@69.164.201.80:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 2858
+vless://40992c2a-513e-4837-9594-23411fd42afd@178.128.195.120:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Germany 3220
+vless://40992c2a-513e-4837-9594-23411fd42afd@35.91.49.119:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-United States 6137
+vless://40992c2a-513e-4837-9594-23411fd42afd@206.189.21.215:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United Kingdom 7594
+vless://40992c2a-513e-4837-9594-23411fd42afd@15.175.60.210:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-Canada 1328
+vless://40992c2a-513e-4837-9594-23411fd42afd@50.116.45.215:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 8040
+vless://84b541db-860b-4ee0-939b-4c80b550f9a8@13.135.106.24:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dkueipfna6pt9mr215epq2ryth6ynajyak1bixuc7kbqvu5s17beil3w86frol0no&security=tls&sni=aws67-579d.ir-learn.com&type=ws#Other-United Kingdom 2105
+vless://96ef3729-5154-4be4-a050-92e7f1d7088e@aws48-a255.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dr8324wmvfdr2r5jzl5sd0dhxwu19h6dlpdw3xztiay6crnxjsblm2wo6bhhryulu&security=tls&sni=aws48-a255.ir-learn.com&type=ws#Other-Canada 4432
+vless://40992c2a-513e-4837-9594-23411fd42afd@64.225.110.255:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Germany 3347
+vless://40992c2a-513e-4837-9594-23411fd42afd@168.144.169.11:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Australia 9637
+vless://40992c2a-513e-4837-9594-23411fd42afd@108.133.178.192:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Ireland 9255
+vless://7122b26b-d44f-4013-84c7-be94e324dea7@15.224.250.59:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dt3btdn8ivej77va5rf87uvm7zrp8vs5k42tdprssm14wd0qv7uvfanc21pkcc17m&security=tls&sni=aws96-2b5b.ir-learn.com&type=ws#Other-France 1274
+vless://40992c2a-513e-4837-9594-23411fd42afd@18.188.215.114:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-United States 2061
+vless://40992c2a-513e-4837-9594-23411fd42afd@170.64.136.67:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Australia 8470
+vless://40992c2a-513e-4837-9594-23411fd42afd@165.232.89.157:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Netherlands 349
+vless://224834a2-7496-40d1-aa57-262675b2b25f@16.16.41.238:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D23yfyd6vggwu9vaf5o68gpyovsw0iecloh287pzq0qj5yqkwtnxkfwz4egj9thd9&security=tls&sni=aws65-f5b3.ir-learn.com&type=ws#Other-Sweden 576
+vless://40992c2a-513e-4837-9594-23411fd42afd@15.156.194.133:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Canada 3445
+vless://40992c2a-513e-4837-9594-23411fd42afd@15.224.110.16:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-France 6071
+vless://40992c2a-513e-4837-9594-23411fd42afd@161.35.80.171:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Netherlands 8706
+vless://9461c147-6ba3-47bb-b8e8-e613a7b8c83d@13.61.54.216:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D81tvc251bczlqsyat5uoi4wzp5ugvtwvrky0sim2bh2k4cy9jdj7yts7je7a3f5b&security=tls&sni=aws74-ee2f.ir-learn.com&type=ws#Other-United States 5115
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.236.254.200:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 3622
+vless://40992c2a-513e-4837-9594-23411fd42afd@165.227.137.235:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Germany 249
+vless://ad3db5b6-8a0d-40f1-a5de-ccabc4673fec@56.228.123.231:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dkfakbac0oj2hswg6rnqde5rddvgkfpi2oc0nl8jln1lmb1g5yff3za28v0y1ht0c&security=tls&sni=aws56-010d.ir-learn.com&type=ws#Other-Sweden 3309
+vless://40992c2a-513e-4837-9594-23411fd42afd@157.245.38.119:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United Kingdom 485
+vless://40992c2a-513e-4837-9594-23411fd42afd@188.166.46.128:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Netherlands 7167
+vless://40992c2a-513e-4837-9594-23411fd42afd@3.252.89.243:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-Ireland 7564
+vless://40992c2a-513e-4837-9594-23411fd42afd@170.64.129.141:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Australia 7825
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.235.146.112:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 5651
+vless://40992c2a-513e-4837-9594-23411fd42afd@207.154.193.81:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Germany 1283
+vless://40992c2a-513e-4837-9594-23411fd42afd@165.22.198.161:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Netherlands 1541
+vless://d0b92962-b469-47df-845d-2488b7eea9b7@91.107.245.203:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Germany-VIP 486
+vless://40992c2a-513e-4837-9594-23411fd42afd@104.105.203.76:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-France 4425
+vless://40992c2a-513e-4837-9594-23411fd42afd@157.230.112.80:443?flow=x26-3-27&encryption=none&fp=chrome&headerType=http&path=%2F&pbk=gPBfmSA6lnQVw-GtlxHF1UdWCfgzD0X2PFWXN2cx12U&security=reality&sid=1536&sni=www.cloudflare.com&spx=%2F9ea5cee1325a33b&support-x25519mlkem768=true&type=tcp#normalx-Germany 862
+vless://40992c2a-513e-4837-9594-23411fd42afd@142.93.4.193:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 9668
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.235.129.20:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 4360
+vless://40992c2a-513e-4837-9594-23411fd42afd@165.232.32.32:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United Kingdom 7562
+vless://40992c2a-513e-4837-9594-23411fd42afd@170.64.238.159:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Australia 148
+vless://40992c2a-513e-4837-9594-23411fd42afd@138.68.90.28:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Germany 4997
+vless://3485b061-a6ce-4e8a-b5ed-f272a69abc9e@13.43.127.179:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D0u4tugjd01vutcd952229qqsf1wjg5silmgg1nkwt7mntb487h07lffgd9dflrbn&security=tls&sni=aws85-91fd.ir-learn.com&type=ws#Other-United Kingdom 4673
+vless://40992c2a-513e-4837-9594-23411fd42afd@18.135.105.242:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-United Kingdom 5690
+vless://40992c2a-513e-4837-9594-23411fd42afd@63.187.185.196:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Germany 8226
+vless://40992c2a-513e-4837-9594-23411fd42afd@209.38.166.6:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United Kingdom 3251
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.236.15.132:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United Kingdom 8327
+vless://40992c2a-513e-4837-9594-23411fd42afd@13.60.146.142:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-Sweden 36
+vless://40992c2a-513e-4837-9594-23411fd42afd@54.216.131.157:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-Ireland 6400
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.239.155.30:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 375
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.232.151.131:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Sweden 5004
+vless://40992c2a-513e-4837-9594-23411fd42afd@64.226.82.250:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Germany 1221
+vless://40992c2a-513e-4837-9594-23411fd42afd@16.54.241.127:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-Canada 1502
+vless://40992c2a-513e-4837-9594-23411fd42afd@16.171.115.0:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Sweden 5250
+vless://40992c2a-513e-4837-9594-23411fd42afd@157.245.84.231:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 1058
+vless://40992c2a-513e-4837-9594-23411fd42afd@165.232.88.193:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Netherlands 2925
+vless://40992c2a-513e-4837-9594-23411fd42afd@45.79.203.67:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 470
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.105.77.194:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Germany 605
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.232.218.145:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Italy 7990
+vless://40992c2a-513e-4837-9594-23411fd42afd@167.99.9.29:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 6818
+vless://40992c2a-513e-4837-9594-23411fd42afd@167.172.37.33:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Netherlands 260
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.235.138.218:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 5224
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.233.155.173:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 9156
+vless://40992c2a-513e-4837-9594-23411fd42afd@157.245.252.207:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 70
+vless://40992c2a-513e-4837-9594-23411fd42afd@3.73.231.246:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Germany 8987
+vless://40992c2a-513e-4837-9594-23411fd42afd@67.205.139.153:443?flow=x26-3-27&encryption=none&fp=chrome&headerType=http&path=%2F&pbk=gPBfmSA6lnQVw-GtlxHF1UdWCfgzD0X2PFWXN2cx12U&security=reality&sid=1536&sni=www.cloudflare.com&spx=%2F9ea5cee1325a33b&support-x25519mlkem768=true&type=tcp#normalx-United States 3173
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.237.124.71:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United Kingdom 7009
+vless://40992c2a-513e-4837-9594-23411fd42afd@52.16.58.116:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Ireland 9254
+vless://40992c2a-513e-4837-9594-23411fd42afd@167.172.42.99:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Netherlands 7114
+vless://40992c2a-513e-4837-9594-23411fd42afd@15.237.20.226:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-France 1438
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.239.147.241:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 3726
+vless://40992c2a-513e-4837-9594-23411fd42afd@15.156.194.133:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-Canada 2785
+vless://40992c2a-513e-4837-9594-23411fd42afd@34.242.114.13:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Ireland 1137
+vless://40992c2a-513e-4837-9594-23411fd42afd@188.166.46.128:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Netherlands 1430
+vless://f08dd7d5-13d4-4bfa-9796-248feb4d1796@aws21-d83b.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D42hmzzz2v1kyfm8bfyhl8vmo8g4969y3upt3qkqvxzbv7lots91lap980apo24b2&security=tls&sni=aws21-d83b.ir-learn.com&type=ws#Other-Canada 7358
+vless://40992c2a-513e-4837-9594-23411fd42afd@159.223.155.27:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 8272
+vless://40992c2a-513e-4837-9594-23411fd42afd@16.170.118.27:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-Sweden 8430
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.234.247.87:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 9482
+vless://40992c2a-513e-4837-9594-23411fd42afd@74.207.245.15:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 6038
+vless://40992c2a-513e-4837-9594-23411fd42afd@85.90.245.240:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Germany 6650
+vless://40992c2a-513e-4837-9594-23411fd42afd@170.64.219.117:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Australia 6313
+vless://40992c2a-513e-4837-9594-23411fd42afd@54.188.207.246:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-United States 8370
+vless://40992c2a-513e-4837-9594-23411fd42afd@3.224.42.117:443?flow=x26-3-27&encryption=none&fp=chrome&headerType=http&path=%2F&pbk=gPBfmSA6lnQVw-GtlxHF1UdWCfgzD0X2PFWXN2cx12U&security=reality&sid=1536&sni=www.cloudflare.com&spx=%2F9ea5cee1325a33b&support-x25519mlkem768=true&type=tcp#Other-United States 368
+vless://40992c2a-513e-4837-9594-23411fd42afd@34.234.215.222:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-United States 6841
+vless://40992c2a-513e-4837-9594-23411fd42afd@138.68.177.253:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United Kingdom 7925
+vless://40992c2a-513e-4837-9594-23411fd42afd@66.228.50.21:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 8231
+vless://40992c2a-513e-4837-9594-23411fd42afd@165.232.96.83:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United Kingdom 4515
+vless://40992c2a-513e-4837-9594-23411fd42afd@170.64.227.43:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Australia 9531
+vless://40992c2a-513e-4837-9594-23411fd42afd@104.248.93.226:443?flow=x26-3-27&encryption=none&fp=chrome&headerType=http&path=%2F&pbk=gPBfmSA6lnQVw-GtlxHF1UdWCfgzD0X2PFWXN2cx12U&security=reality&sid=1536&sni=www.cloudflare.com&spx=%2F9ea5cee1325a33b&support-x25519mlkem768=true&type=tcp#normalx-Netherlands 7616
+vless://a5842ead-4a3a-48fb-8bf8-40b8cabcb948@3.69.57.134:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dzemhofvjubbzw8zsu0wop3u9df4r1mx7vl4j9cnirq7tw5p5rxu3jr9fofo0dykg&security=tls&sni=aws100-e525.ir-learn.com&type=ws#Other-Germany 7067
+vless://40992c2a-513e-4837-9594-23411fd42afd@50.112.248.179:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-United States 7186
+vless://40992c2a-513e-4837-9594-23411fd42afd@16.58.93.2:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-United States 9403
+vless://40992c2a-513e-4837-9594-23411fd42afd@63.189.26.249:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-Germany 9762
+vless://40992c2a-513e-4837-9594-23411fd42afd@104.105.203.141:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-France 366
+vless://40992c2a-513e-4837-9594-23411fd42afd@16.192.90.187:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Sweden 7258
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.236.194.180:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Germany 6870
+vless://40992c2a-513e-4837-9594-23411fd42afd@18.237.179.75:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-United States 5207
+vless://40992c2a-513e-4837-9594-23411fd42afd@74.207.252.248:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United States 3518
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.239.4.105:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-France 1675
+vless://cf140a83-9a10-4ab8-bfd4-9742b9a449e4@[2a05:d018:15c3:8100:c390:88ec:eef9:b1cf]:14497?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Ireland VIP 6213
+vless://40992c2a-513e-4837-9594-23411fd42afd@66.228.53.84:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 4887
+vless://40992c2a-513e-4837-9594-23411fd42afd@54.72.36.127:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Ireland 7458
+vless://40992c2a-513e-4837-9594-23411fd42afd@164.90.195.172:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Netherlands 3479
+vless://40992c2a-513e-4837-9594-23411fd42afd@45.79.175.234:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-United States 2181
+vless://40992c2a-513e-4837-9594-23411fd42afd@3.216.95.253:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-United States 1967
+vless://40992c2a-513e-4837-9594-23411fd42afd@13.40.72.22:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-United Kingdom 5156
+vless://40992c2a-513e-4837-9594-23411fd42afd@3.9.70.65:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-United Kingdom 502
+vless://40992c2a-513e-4837-9594-23411fd42afd@201.79.1.228:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Germany 7154
+vless://40992c2a-513e-4837-9594-23411fd42afd@104.248.164.33:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United Kingdom 6698
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.238.229.35:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Italy 7200
+vless://40992c2a-513e-4837-9594-23411fd42afd@184.195.191.72:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-United States 6668
+vless://40992c2a-513e-4837-9594-23411fd42afd@144.126.207.120:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United Kingdom 7060
+vless://40992c2a-513e-4837-9594-23411fd42afd@142.93.135.24:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Netherlands 9437
+vless://40992c2a-513e-4837-9594-23411fd42afd@13.37.178.202:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-France 1830
+vless://40992c2a-513e-4837-9594-23411fd42afd@178.62.11.196:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United Kingdom 7313
+vless://b691c9e8-ccf5-488b-b792-a40c8c384b97@aws35-05ba.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dkgq4l8981l5cdylg4yk4rt2b7gwim3bawmkciqwglr52nb79a8zji3fxb0izsy3f&security=tls&sni=aws35-05ba.ir-learn.com&type=ws#Other-United States 4729
+vless://40992c2a-513e-4837-9594-23411fd42afd@170.64.178.241:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Australia 2852
+vless://40992c2a-513e-4837-9594-23411fd42afd@170.64.171.94:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Australia 3784
+vless://40992c2a-513e-4837-9594-23411fd42afd@209.38.166.6:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-United Kingdom 6104
+vless://e146fca5-0662-4ccb-88e5-3f33e637e5ee@aws47-0876.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D2uqf63xdk9tl5swm9kh4z3gpg50n1ls0yxl9na87xblizh36a9vqorqat3rdgycg&security=tls&sni=aws47-0876.ir-learn.com&type=ws#Other-Germany 1561
+vless://40992c2a-513e-4837-9594-23411fd42afd@63.189.26.249:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Germany 9069
+vless://40992c2a-513e-4837-9594-23411fd42afd@206.189.106.248:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Netherlands 229
+vless://40992c2a-513e-4837-9594-23411fd42afd@3.133.200.140:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#Other-United States 5529
+vless://40992c2a-513e-4837-9594-23411fd42afd@15.175.60.210:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Canada 9506
+vless://40992c2a-513e-4837-9594-23411fd42afd@207.154.193.81:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Germany 8181
+vless://40992c2a-513e-4837-9594-23411fd42afd@32.189.164.166:443?flow=x26-3-27&encryption=none&fp=chrome&headerType=http&path=%2F&pbk=gPBfmSA6lnQVw-GtlxHF1UdWCfgzD0X2PFWXN2cx12U&security=reality&sid=1536&sni=www.cloudflare.com&spx=%2F9ea5cee1325a33b&support-x25519mlkem768=true&type=tcp#Other-United States 116
+vless://40992c2a-513e-4837-9594-23411fd42afd@178.128.241.226:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Netherlands 8700
+vless://40992c2a-513e-4837-9594-23411fd42afd@18.170.226.178:443?flow=x26-3-27&encryption=none&fp=chrome&headerType=http&path=%2F&pbk=gPBfmSA6lnQVw-GtlxHF1UdWCfgzD0X2PFWXN2cx12U&security=reality&sid=1536&sni=www.cloudflare.com&spx=%2F9ea5cee1325a33b&support-x25519mlkem768=true&type=tcp#Other-United Kingdom 9278
+vless://40992c2a-513e-4837-9594-23411fd42afd@209.38.220.135:443?flow=x26-3-27&encryption=none&fp=chrome&headerType=http&path=%2F&pbk=gPBfmSA6lnQVw-GtlxHF1UdWCfgzD0X2PFWXN2cx12U&security=reality&sid=1536&sni=www.cloudflare.com&spx=%2F9ea5cee1325a33b&support-x25519mlkem768=true&type=tcp#normalx-Germany 8337
+vless://4577e3b6-2d76-4612-988c-d197d256348f@3.125.248.13:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dlrty4pr72a2if0jgdl82tv3safyc3e3u74bmpvjjgzjxynyv1kitozkaxo4jh0xi&security=tls&sni=aws64-2216.ir-learn.com&type=ws#Other-France 9851
+vless://40992c2a-513e-4837-9594-23411fd42afd@3.9.70.65:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-United Kingdom 916
+vless://40992c2a-513e-4837-9594-23411fd42afd@167.99.44.189:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Netherlands 8844
+vless://40992c2a-513e-4837-9594-23411fd42afd@134.199.173.157:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Australia 4953
+vless://40992c2a-513e-4837-9594-23411fd42afd@64.225.110.223:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Germany 5072
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.238.240.50:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Sweden 9817
+vless://9015c509-fcfe-46b9-b417-cebac4a0273b@aws36-dec3.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dai6vmhp33s654tgkqkt6iswsb1v3p4my2ootmzy8tpuo7wuxc5j18t30a5aldjud&security=tls&sni=aws36-dec3.ir-learn.com&type=ws#Other-United States 9878
+vless://50dbb011-4bed-4354-b657-eb464aea0a05@aws4873-91dd.ir-learn.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dqsjvsuzh7tr36o8vl73a4fd8s5el137j6j78n5e04ii7rkfuzq68npefs7w12gzx&security=tls&sni=aws4873-91dd.ir-learn.com&type=ws#Other-United Kingdom 7394
+vless://d0b92962-b469-47df-845d-2488b7eea9b7@91.107.243.127:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#Other-Germany-VIP 827
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.232.207.139:443?encryption=none&headerType=http&host=tgju.org&path=%2F&security=none&type=tcp#normalx-Italy 6282
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.104.143.38:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Germany 3571
+vless://40992c2a-513e-4837-9594-23411fd42afd@172.238.255.241:443?encryption=none&headerType=http&host=store.steampowered.com&path=%2F&security=none&type=tcp#normalx-Sweden 6164
